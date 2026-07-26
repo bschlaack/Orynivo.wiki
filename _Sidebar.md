@@ -1,0 +1,22 @@
+**Orynivo Wiki**
+
+- [[Home]]
+- [[Installation]]
+- [[First-Setup]]
+- [[Local-Library]]
+- [[Orynivo-Server]]
+- [[Audio-Output]]
+- [[Playback-and-DSP]]
+- [[Playlists-and-Queue]]
+- [[Plex-Radio-and-Podcasts]]
+- [[AI-Chat-and-MCP]]
+- [[Updates-and-Releases]]
+- [[Troubleshooting]]
+- [[Building-from-Source]]
+- [[Security-and-Privacy]]
+
+---
+
+[Source repository](https://github.com/bschlaack/Orynivo)  
+[Releases](https://github.com/bschlaack/Orynivo/releases)  
+[Issues](https://github.com/bschlaack/Orynivo/issues)

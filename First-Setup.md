@@ -1,0 +1,27 @@
+# First Setup
+
+1. Open **Settings**.
+2. Select the interface language and light or dark theme.
+3. Add one or more local library directories, configure an [[Orynivo-Server]],
+   or use both.
+4. Select or create an output profile under **Playback**.
+5. Start a library scan and wait for the initial indexing to finish.
+
+If neither local directories nor a server are configured, the Library section
+shows a setup hint. Server-only configurations still expose Artists, Albums,
+Tracks, and the shared Folder structure view.
+
+## Output profiles
+
+Output profiles store a name, backend, and device selection. Multiple profiles
+can be retained and switched from the transport bar without reconfiguring the
+application.
+
+See [[Audio-Output]] for platform-specific choices.
+
+## Optional services
+
+- Configure Plex servers in Settings.
+- Enable Internet Radio and Podcasts from Appearance if hidden.
+- Configure [[AI-Chat-and-MCP]] under Integration.
+- Enable signed update checks under Appearance.
