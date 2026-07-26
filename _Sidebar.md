@@ -10,6 +10,7 @@
 - [[Playlists-and-Queue]]
 - [[Plex-Radio-and-Podcasts]]
 - [[AI-Chat-and-MCP]]
+  - [[MCP-Tool-Reference]]
 - [[Updates-and-Releases]]
 - [[Troubleshooting]]
 - [[Building-from-Source]]
