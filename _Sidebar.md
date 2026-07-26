@@ -17,6 +17,6 @@
 
 ---
 
-[Source repository](https://github.com/bschlaack/Orynivo)  
-[Releases](https://github.com/bschlaack/Orynivo/releases)  
-[Issues](https://github.com/bschlaack/Orynivo/issues)
+- [Source repository](https://github.com/bschlaack/Orynivo)
+- [Releases](https://github.com/bschlaack/Orynivo/releases)
+- [Issues](https://github.com/bschlaack/Orynivo/issues)
