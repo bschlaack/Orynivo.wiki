@@ -37,12 +37,14 @@ Start Infinite Mix from the Dashboard or **Up next**. Initial calculation is
 shown in a blocking progress overlay while Orynivo loads listening affinity,
 available libraries, candidates, and the first queue entries.
 
-The mix uses:
+Before starting, the compact profile editor lets you choose:
 
-- genre affinity from the previous 14 days of listening;
-- favorite tracks;
-- the local library and every reachable Orynivo Server;
-- a discovery component for variety.
+- a calm, balanced, or energetic mood;
+- a familiar-to-adventurous discovery level;
+- a listening-history period of 3, 7, 30, or 90 days;
+- the local library and individual Orynivo Server sources;
+- stronger weighting for favorites and rarely played tracks;
+- optional genres to include or exclude.
 
 Orynivo avoids tracks already in the queue and suppresses immediate track,
 album, and artist repetition. It initially appends 20 recommendations and
@@ -50,6 +52,9 @@ automatically prepares another batch in the background when five tracks remain.
 The normal Up Next source badges show whether each entry is local or belongs to
 an Orynivo Server.
 
-Use the Infinite Mix controls in **Up next** to stop automatic replenishment or
-start a newly calculated mix. Clearing Up next also stops the active mix.
-
+While the mix is active, **Up next** displays its active or paused state. You
+can pause or resume replenishment, adjust the profile, replace the next
+suggestion, and give **More like this** or **Less like this** feedback for a
+suggestion. **Exclude track** prevents the selected title from appearing in
+future mixes. The profile and feedback are retained between launches without
+persisting authenticated playback URLs. Clearing Up next stops the active mix.
