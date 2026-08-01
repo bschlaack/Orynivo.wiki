@@ -7,6 +7,7 @@
 - [[Orynivo-Server]]
 - [[Audio-Output]]
 - [[Playback-and-DSP]]
+- [[Genre-Cloud-and-Infinite-Mix]]
 - [[Playlists-and-Queue]]
 - [[Plex-Radio-and-Podcasts]]
 - [[AI-Chat-and-MCP]]

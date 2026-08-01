@@ -15,6 +15,7 @@ the local network.
 
 ## Features and integrations
 
+- [[Genre-Cloud-and-Infinite-Mix]]
 - [[Playlists-and-Queue]]
 - [[Plex-Radio-and-Podcasts]]
 - [[AI-Chat-and-MCP]]

@@ -30,3 +30,8 @@ stopping the current track, and restored after a wholesale queue replacement.
 Tracks, albums, and folders can be dragged onto the Up Next sidebar item.
 Credential-bearing remote URLs are converted to stable references whenever
 data is persisted.
+
+[[Infinite Mix|Genre-Cloud-and-Infinite-Mix#infinite-mix]] can populate this
+same queue from recent listening, favorites, the local library, and reachable
+Orynivo Servers. It adds an initial batch and refills in the background as the
+queue approaches its end.

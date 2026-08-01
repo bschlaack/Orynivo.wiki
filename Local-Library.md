@@ -27,6 +27,10 @@ configured Orynivo Servers. Source badges and source filters retain the origin
 of each row. Artists with equivalent normalized names are unified across local
 and Orynivo Server libraries.
 
+The [[Genre Cloud and Infinite Mix|Genre-Cloud-and-Infinite-Mix]] page explains
+hierarchical genre discovery, track and album recommendations, and the
+source-aware automatically replenished queue.
+
 ## Data location
 
 The local SQLite database, artwork, waveform data, search index, and caches are
