@@ -24,6 +24,23 @@ Orynivo therefore also checks conventional package-manager paths.
 - Confirm firewall and local-network routing.
 - Check the server service and its data-directory permissions.
 
+## AirPlay 2 receiver is missing or becomes silent
+
+- Confirm that the computer and receiver can exchange multicast DNS traffic and
+  are not separated by client isolation or a filtered VLAN.
+- Refresh or recreate the output profile after a receiver address changes.
+- Stop another AirPlay sender before testing; a receiver may accept only one
+  active session.
+- Keep UDP 319/320 available for PTP and allow the receiver-selected UDP media
+  ports through the local firewall.
+- Retry with a local output profile to distinguish receiver/network behavior
+  from decoding or library problems.
+
+Native AirPlay 2 is experimental. When reporting a problem, include the
+receiver model, firmware version, whether it belongs to a stereo pair or group,
+and whether playback fails immediately, after a fixed interval, or only after
+seeking. Never attach credentials or authenticated URLs.
+
 ## Library changes are missing
 
 Wait for watcher activity to finish, use the header refresh action, or start a

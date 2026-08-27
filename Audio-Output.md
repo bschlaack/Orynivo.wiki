@@ -1,5 +1,25 @@
 # Audio Output
 
+## AirPlay and AirPlay 2
+
+AirPlay output profiles discover receivers advertised through `_raop._tcp`.
+On Windows, Orynivo prefers its bundled native AirPlay 2 bridge and otherwise
+falls back to a separately installed compatible `raop_play` helper. The native
+path decodes audio to 44.1 kHz, 16-bit stereo PCM and applies Orynivo volume and
+ReplayGain before encrypted ALAC transmission.
+
+> **Experimental:** Native AirPlay 2 support is based on interoperability
+> research because Apple does not publish a complete sender specification.
+> Continuous playback, seeking, and stereo-pair output have been verified with
+> the tested Sonos receiver. Other receiver models, firmware versions, speaker
+> groups, and network configurations may behave differently. Keep a local
+> output profile available as a fallback.
+
+AirPlay output currently does not support Orynivo's parametric equalizer or
+gapless transitions. Discovery and session setup also depend on multicast DNS,
+PTP, and receiver-selected network ports being permitted between the computer
+and receiver.
+
 ## Windows
 
 - **WASAPI exclusive** for PCM playback

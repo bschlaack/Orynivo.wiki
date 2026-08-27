@@ -15,8 +15,11 @@ dotnet build Orynivo/Orynivo.csproj
 dotnet build Orynivo.Server/Orynivo.Server.csproj
 ```
 
-On Windows, `build.ps1` builds the vendored cwASIO bridge and optionally the
-Steinberg bridge when an ASIO SDK directory is supplied.
+On Windows, `build.ps1` builds and tests the experimental native AirPlay 2
+bridge and the vendored cwASIO bridge, then optionally builds the Steinberg
+bridge when an ASIO SDK directory is supplied. Use
+`-SkipAirPlay2Bridge` only when intentionally building without experimental
+native AirPlay 2 support.
 
 ## Linux desktop publish
 
