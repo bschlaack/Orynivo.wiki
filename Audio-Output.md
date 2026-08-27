@@ -6,7 +6,15 @@ AirPlay output profiles discover receivers advertised through `_raop._tcp`.
 On Windows, Orynivo prefers its bundled native AirPlay 2 bridge and otherwise
 falls back to a separately installed compatible `raop_play` helper. The native
 path decodes audio to 44.1 kHz, 16-bit stereo PCM and applies Orynivo volume and
-ReplayGain before encrypted ALAC transmission.
+ReplayGain before encrypted ALAC transmission. Orynivo also sends title,
+artist, album, and available JPEG/PNG cover artwork to the receiver's
+now-playing display. Play, Pause, Next, and Previous actions made in the Sonos
+app are sent back over the authenticated AirPlay event channel and control
+Orynivo's shared transport. After a receiver-side pause, Play rebuilds the
+AirPlay session at the current position for Sonos compatibility. Timeline
+seeking initiated by the receiver app is
+not yet synchronized because AirPlay exposes it through a separate DACP control
+endpoint rather than that event channel.
 
 > **Experimental:** Native AirPlay 2 support is based on interoperability
 > research because Apple does not publish a complete sender specification.

@@ -12,6 +12,7 @@ the local network.
 - [[Orynivo-Server]]
 - [[Audio-Output]]
 - [[Playback-and-DSP]]
+- [[Feature-Status]]
 
 ## Features and integrations
 
