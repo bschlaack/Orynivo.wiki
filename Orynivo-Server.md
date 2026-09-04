@@ -39,6 +39,44 @@ Remote rows are merged into the shared library views. Credentials remain in
 client configuration and credential-bearing stream URLs must never be stored in
 playlists, the playback queue, logs, or model-visible tool output.
 
+## Structured search endpoint
+
+Current desktop clients use the authenticated endpoint below for filtered MCP
+and AI Chat searches against a remote library:
+
+```text
+GET /api/search/structured
+```
+
+It accepts these optional query parameters:
+
+| Parameter | Meaning |
+| --- | --- |
+| `q` | Free-text artist, album, or track query. |
+| `type` | `all`, `tracks`, `albums`, or `artists`. |
+| `yearFrom`, `yearTo` | Inclusive release-year range. |
+| `addedFrom` | Inclusive Unix timestamp for the library-added time. |
+| `addedBefore` | Exclusive Unix timestamp for the library-added time. |
+| `sort` | `relevance`, `added_desc`, `added_asc`, `year_desc`, `year_asc`, or `title`. |
+| `limit` | Maximum results per category; clamped to `1`–`50`. |
+
+The request must provide a query, filter, or sort order. The endpoint requires
+the same `X-Api-Key` authentication as the other server API routes. The desktop
+client converts the human-readable ISO-8601 dates accepted by `search_library`
+to the timestamp boundaries used here.
+
+Example:
+
+```bash
+curl -G 'http://server:5280/api/search/structured' \
+  -H 'X-Api-Key: YOUR_API_KEY' \
+  --data-urlencode 'type=albums' \
+  --data-urlencode 'yearFrom=1998' \
+  --data-urlencode 'yearTo=1998' \
+  --data-urlencode 'sort=title' \
+  --data-urlencode 'limit=20'
+```
+
 ## Updates
 
 Remote server updates are opt-in and use signed, hash-verified DEB/RPM bundles.

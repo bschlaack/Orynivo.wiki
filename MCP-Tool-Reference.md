@@ -1,6 +1,6 @@
 # MCP Tool Reference
 
-Orynivo exposes 23 tools. External clients call them through the shared MCP
+Orynivo exposes 32 tools. External clients call them through the shared MCP
 endpoint documented in [[AI-Chat-and-MCP]]. The embedded AI chat uses the same
 tools directly inside the application.
 
@@ -19,6 +19,7 @@ Arguments marked **required** must be supplied.
 | `stop` | None | Stops playback. |
 | `seek` | **`positionSeconds`**: number | Seeks to an absolute position in seconds. |
 | `set_volume` | **`volume`**: number from `0` to `1` | Sets player volume. |
+| `set_current_favorite` | **`favorite`**: Boolean | Marks or unmarks the currently playing local or Orynivo Server track as a favourite. |
 
 Example:
 
@@ -59,7 +60,24 @@ Example:
 
 | Tool | Arguments | Result or effect |
 | --- | --- | --- |
-| `search_library` | **`query`**: string; `limit`: integer `1`–`50`, default `10` | Searches the local library and every configured Orynivo Server. |
+| `search_library` | All arguments are optional; see below | Searches or browses the local library and every configured Orynivo Server. |
+
+Structured search arguments:
+
+| Argument | Type | Meaning |
+| --- | --- | --- |
+| `query` | String | Free-text artist, album, or track query. It may be omitted when a filter or sort order is supplied. |
+| `resultType` | String | `all`, `tracks`, `albums`, or `artists`; default `all`. |
+| `yearFrom` | Integer | Inclusive minimum release year. |
+| `yearTo` | Integer | Inclusive maximum release year. Use the same value as `yearFrom` for one exact year. |
+| `addedFrom` | String | Inclusive library-added date in `YYYY-MM-DD` or ISO-8601 form. |
+| `addedTo` | String | Inclusive library-added date in `YYYY-MM-DD` or ISO-8601 form. |
+| `sort` | String | `relevance`, `added_desc`, `added_asc`, `year_desc`, `year_asc`, or `title`. |
+| `limit` | Integer | Maximum results per category, `1`–`50`; default `10`. |
+
+`yearFrom` and `yearTo` refer to the release year stored in the media metadata.
+Orynivo does not currently store a separate composition year. Date and year
+filters can be combined with a free-text query.
 
 Remote tracks are returned as stable references:
 
@@ -80,6 +98,69 @@ internally.
   }
 }
 ```
+
+Newest tracks:
+
+```json
+{
+  "name": "search_library",
+  "arguments": {
+    "resultType": "tracks",
+    "sort": "added_desc",
+    "limit": 20
+  }
+}
+```
+
+Albums released in 1998 and added since 1 August 2026:
+
+```json
+{
+  "name": "search_library",
+  "arguments": {
+    "resultType": "albums",
+    "yearFrom": 1998,
+    "yearTo": 1998,
+    "addedFrom": "2026-08-01",
+    "sort": "title"
+  }
+}
+```
+
+Structured remote searches require an updated Orynivo Server. An older server
+is reported as unavailable for structured search rather than being mistaken for
+an empty result.
+
+## Infinite Mix
+
+| Tool | Arguments | Result or effect |
+| --- | --- | --- |
+| `control_infinite_mix` | **`action`**: `start`, `pause`, `resume`, or `stop` | Controls Infinite Mix. Starting uses the saved mix profile and configured local and remote sources. |
+
+## Audio output and equalizer
+
+| Tool | Arguments | Result or effect |
+| --- | --- | --- |
+| `list_output_profiles` | None | Lists configured output profiles and identifies the selected profile. |
+| `select_output_profile` | **`profile`**: exact profile name | Selects an output profile and safely resumes active playback on it. |
+| `list_equalizer_profiles` | None | Lists equalizer profiles, the selected profile, and the enabled state. |
+| `configure_equalizer` | `profile`: exact profile name; **`enabled`**: Boolean | Selects an optional profile and enables or disables PCM equalization. |
+
+Use the corresponding `list_…` tool before selecting a profile so the model
+has the exact configured name.
+
+## Current lyrics
+
+| Tool | Arguments | Result or effect |
+| --- | --- | --- |
+| `get_current_lyrics` | None | Returns already cached lyrics for the current local or remote track. It does not start an external download. |
+
+## Orynivo Servers
+
+| Tool | Arguments | Result or effect |
+| --- | --- | --- |
+| `list_orynivo_servers` | None | Lists configured server display names without exposing URLs or API keys. |
+| `scan_orynivo_server` | **`server`**: exact display name | Starts a normal library scan on one server. It does not start ReplayGain maintenance. |
 
 ## Playlists
 
