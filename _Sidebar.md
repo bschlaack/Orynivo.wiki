@@ -4,6 +4,7 @@
 - [[Installation]]
 - [[First-Setup]]
 - [[Local-Library]]
+  - [[Library-Doctor]]
 - [[Orynivo-Server]]
 - [[Audio-Output]]
 - [[Playback-and-DSP]]

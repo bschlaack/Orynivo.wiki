@@ -1,5 +1,8 @@
 # Local Library
 
+For consistency checks, missing enrichment, and guided MusicBrainz corrections,
+see [[Library-Doctor]].
+
 ## Supported content
 
 The scanner imports common PCM and compressed formats including FLAC, MP3,
