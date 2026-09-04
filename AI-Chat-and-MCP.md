@@ -34,8 +34,24 @@ address is:
 http://localhost:49200/mcp
 ```
 
-The port can be changed in Settings. Orynivo binds exclusively to `localhost`,
-so the endpoint is not exposed to other computers on the network.
+The port can be changed in Settings. By default Orynivo binds exclusively to
+`localhost`, so the endpoint is not exposed to other computers. Enabling
+**Allow access from the local network** binds it to all network interfaces and
+requires the displayed bearer token for every `/mcp` request.
+
+For a client on another computer, use Orynivo's LAN address and configure the
+HTTP header:
+
+```text
+Authorization: Bearer <token from Orynivo Settings>
+```
+
+The exact header configuration depends on the MCP client. The token is created
+automatically when network access is enabled and can be replaced with
+**Generate new**. Replacing it disconnects clients that still use the old
+value. Plain HTTP does not encrypt the token; use a trusted reverse proxy with
+HTTPS or a VPN on networks that are not fully trusted. A host firewall may also
+need an inbound rule for the selected TCP port.
 
 There is no separate URL for each tool. MCP clients list and call tools through
 the shared `/mcp` endpoint. A URL such as
@@ -157,8 +173,9 @@ An optional domain allowlist can further restrict page fetching.
 
 ## Security and privacy
 
-- MCP listens on `localhost` only. It has no separate authentication layer, so
-  other processes running locally may attempt to connect while it is enabled.
+- MCP listens on `localhost` by default. Local-only mode has no separate
+  authentication layer, so other processes running locally may attempt to
+  connect while it is enabled. Opt-in network mode requires its bearer token.
 - Remote Orynivo tracks use opaque
   `orynivo://serverId/track/trackId` references. Authentication is resolved
   internally only when playback or queueing is requested.
