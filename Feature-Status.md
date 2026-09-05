@@ -16,6 +16,8 @@ services.
 - WASAPI and ASIO/cwASIO on Windows, OpenAL and direct ALSA on Linux, and
   OpenAL output on macOS
 - Internet radio, podcasts, lyrics, the Genre Cloud, and Infinite Mix
+- Similar-title and Mood Mix recommendations (after the library's audio
+  features have been analyzed; the first calculation may take longer)
 - Signed release manifests, library backup, and update checks
 
 Hardware, drivers, media files, network shares, and library sizes vary widely.

@@ -1,5 +1,14 @@
 # Genre Cloud and Infinite Mix
 
+## Similarity data prerequisite
+
+Features such as **Ähnliche Titel**, Mood Mix, and similarity-based Infinite
+Mix use stored audio-feature vectors. These vectors are generated during a
+library scan when audio analysis is enabled, or later by the background audio
+feature maintenance. The first use may therefore take longer while missing
+vectors are calculated and local/remote vectors are loaded. Subsequent uses
+reuse the in-memory cache until library changes invalidate it.
+
 Orynivo offers two related discovery tools. The Genre Cloud helps you explore
 the taxonomy of the music you own, while Infinite Mix turns recent listening
 habits into an automatically replenished playback queue. Both features combine
