@@ -9,6 +9,8 @@ services.
 
 - Local music libraries, folders, artists, albums, tracks, search, favorites,
   playlists, playback history, and the editable queue
+- Multiple user profiles with background synchronization of personal state
+  across Orynivo clients
 - Orynivo Server browsing and authenticated streaming on the local network
 - PCM playback, ReplayGain, the parametric equalizer, and output profiles
 - WASAPI and ASIO/cwASIO on Windows, OpenAL and direct ALSA on Linux, and
