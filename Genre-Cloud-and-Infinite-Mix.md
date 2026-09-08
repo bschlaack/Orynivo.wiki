@@ -2,7 +2,7 @@
 
 ## Similarity data prerequisite
 
-Features such as **Ähnliche Titel**, Mood Mix, and similarity-based Infinite
+Features such as **Play more like this**, Mood Mix, and similarity-based Infinite
 Mix use stored audio-feature vectors. These vectors are generated during a
 library scan when audio analysis is enabled, or later by the background audio
 feature maintenance. The first use may therefore take longer while missing
@@ -42,7 +42,7 @@ playback, favorites, artwork, and album or artist navigation.
 
 ## Infinite Mix
 
-Start Infinite Mix from the Dashboard or **Up next**. Initial calculation is
+Start Infinite Mix from the Dashboard or **Up Next**. Initial calculation is
 shown in a blocking progress overlay while Orynivo loads listening affinity,
 available libraries, candidates, and the first queue entries.
 
@@ -61,9 +61,9 @@ automatically prepares another batch in the background when five tracks remain.
 The normal Up Next source badges show whether each entry is local or belongs to
 an Orynivo Server.
 
-While the mix is active, **Up next** displays its active or paused state. You
+While the mix is active, **Up Next** displays its active or paused state. You
 can pause or resume replenishment, adjust the profile, replace the next
 suggestion, and give **More like this** or **Less like this** feedback for a
 suggestion. **Exclude track** prevents the selected title from appearing in
 future mixes. The profile and feedback are retained between launches without
-persisting authenticated playback URLs. Clearing Up next stops the active mix.
+persisting authenticated playback URLs. Clearing Up Next stops the active mix.
