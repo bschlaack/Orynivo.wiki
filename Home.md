@@ -4,6 +4,11 @@ Orynivo is a cross-platform desktop music library for Windows, Linux, and
 macOS, accompanied by a headless server for accessing a music collection over
 the local network.
 
+The desktop interface and the product website are available in German,
+English, French, Spanish, Russian, and Simplified Chinese. The website offers
+the same languages from its language selector and publishes static pages for
+each locale.
+
 ## Start here
 
 - [[Installation]]

@@ -1,7 +1,9 @@
 # First Setup
 
 1. Open **Settings**.
-2. Select the interface language and light or dark theme.
+2. Select the interface language and light or dark theme. The interface is
+   available in German, English, French, Spanish, Russian, and Simplified
+   Chinese.
 3. Add one or more local library directories, configure an [[Orynivo-Server]],
    or use both.
 4. Select or create an output profile under **Playback**.

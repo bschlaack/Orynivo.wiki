@@ -5,6 +5,10 @@ server. Most library, playback, and server functions are intended for everyday
 use. Some integrations remain experimental or depend on platform and external
 services.
 
+The supported interface languages are German, English, French, Spanish,
+Russian, and Simplified Chinese. New user-facing features must update every
+language resource before release.
+
 ## Intended for everyday use
 
 - Local music libraries, folders, artists, albums, tracks, search, favorites,
