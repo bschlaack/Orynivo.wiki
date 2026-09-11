@@ -6,7 +6,7 @@ use. Some integrations remain experimental or depend on platform and external
 services.
 
 The supported interface languages are German, English, French, Spanish,
-Russian, and Simplified Chinese. New user-facing features must update every
+Russian, Simplified Chinese, and Hindi. New user-facing features must update every
 language resource before release.
 
 ## Intended for everyday use
