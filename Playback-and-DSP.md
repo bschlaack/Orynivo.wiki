@@ -47,6 +47,18 @@ Orynivo supports:
 Profile changes crossfade briefly to avoid clicks. Filter processing occurs
 after ReplayGain and before PCM output.
 
+## Lyrics and karaoke
+
+The transport's note button replaces the main content with the lyrics view. It
+prefers cached synchronized lyrics, then downloaded or embedded plain lyrics, and
+highlights the active synchronized line while following the audible playback
+position.
+
+**Karaoke** in that view opens a fullscreen window: the active line is centered
+and emphasized while neighbouring lines fade out, over the current cover as a
+dimmed backdrop. Leave it with Esc or a click. Karaoke needs synchronized lyrics;
+a track with only plain lyrics explains that instead of opening the window.
+
 ## Other controls
 
 - Optional +6 dB PCM output boost
