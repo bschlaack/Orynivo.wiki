@@ -34,6 +34,19 @@ The [[Genre Cloud and Infinite Mix|Genre-Cloud-and-Infinite-Mix]] page explains
 hierarchical genre discovery, track and album recommendations, and the
 source-aware automatically replenished queue.
 
+## Backups
+
+Settings > Library can export the managed library data as a ZIP archive and
+import it again. Audio files are not included; their paths and the configured
+library directories are preserved, and a successful import rebuilds the search
+index.
+
+**Scheduled backups** create that archive automatically. Choose an enable toggle,
+an interval in days, how many backups to keep, and a backup folder (default: a
+`backups` folder beneath the per-user data directory), or select **Back up now**
+to run one immediately. Orynivo writes the archive, removes older ones beyond the
+retention count, and shows the last successful run.
+
 ## Data location
 
 The local SQLite database, artwork, waveform data, search index, and caches are
