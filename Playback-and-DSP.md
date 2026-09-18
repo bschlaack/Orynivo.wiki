@@ -12,6 +12,27 @@ ReplayGain can be disabled or set to track or album mode with fallback to the
 other available value. Embedded tags are imported during scanning. Analysis of
 missing values is optional because it can be expensive on large libraries.
 
+## Audio analysis
+
+Optional acoustic analysis derives compact descriptors for every track: energy,
+brightness, dynamics, and the estimated musical key as a Camelot wheel label.
+It decodes at most 90 seconds per track through FFmpeg with one worker thread at
+reduced priority, stores only the resulting numbers in the library database, and
+never modifies your audio files. Sources that cannot be decoded are retried no
+sooner than seven days later.
+
+The descriptors power the metadata-based mixes and the harmonic ordering
+described in **Genre Cloud and Infinite Mix**. Orynivo fills missing values
+automatically in small background batches while playback is active, for local
+tracks and every reachable Orynivo Server. To analyze the complete library at
+once, open **Settings > Playback** and select **Analyze audio features**. The
+action explains itself in the section, reports progress, is cancelled by leaving
+Settings, and requests bounded batches from each configured Orynivo Server.
+
+The estimated key appears as the optional **Key** column in the track tables and
+in **Show track information**. Tonally flat or ambiguous audio intentionally
+receives no key.
+
 ## Parametric equalizer
 
 Orynivo supports:

@@ -2,12 +2,18 @@
 
 ## Similarity data prerequisite
 
-Features such as **Play more like this**, Mood Mix, and similarity-based Infinite
-Mix use stored audio-feature vectors. These vectors are generated during a
-library scan when audio analysis is enabled, or later by the background audio
-feature maintenance. The first use may therefore take longer while missing
-vectors are calculated and local/remote vectors are loaded. Subsequent uses
-reuse the in-memory cache until library changes invalidate it.
+Features such as **Play more like this**, Mood Mix, the activity presets, and
+similarity-based Infinite Mix use stored audio-feature vectors. These vectors
+are built from your library metadata plus the optional acoustic analysis, which
+also estimates each track's musical key. Missing analysis is filled in
+automatically by small background batches, or in one go through **Analyze audio
+features** in **Settings > Playback**; see **Playback and DSP**. The first use
+may therefore take longer while missing vectors are calculated and local and
+remote vectors are loaded. Subsequent uses reuse the in-memory cache until
+library changes invalidate it.
+
+The estimated key is available as the optional **Key** column in the track
+tables and in **Show track information**.
 
 Orynivo offers two related discovery tools. The Genre Cloud helps you explore
 the taxonomy of the music you own, while Infinite Mix turns recent listening
@@ -60,6 +66,22 @@ album, and artist repetition. It initially appends 20 recommendations and
 automatically prepares another batch in the background when five tracks remain.
 The normal Up Next source badges show whether each entry is local or belongs to
 an Orynivo Server.
+
+## Harmonic mixing
+
+When a track's key has been estimated, Orynivo orders each generated batch along
+the Camelot wheel so consecutive tracks mix cleanly: the same key, the relative
+major or minor key, and neighbouring wheel positions are treated as compatible.
+This applies to Infinite Mix and to the **Play more like this**, **Mood mix**, and
+activity mix actions. Tracks without an estimated key keep their ranking order at
+the end of the batch.
+
+You can inspect the result in **Up Next**: enable the optional **Key** column
+from the header's column chooser to see the Camelot label of each queued track.
+Orynivo never guesses a key; tonally flat or ambiguous audio stays without one and
+is simply skipped by the harmonic ordering.
+
+## Controlling the mix
 
 While the mix is active, **Up Next** displays its active or paused state. You
 can pause or resume replenishment, adjust the profile, replace the next
