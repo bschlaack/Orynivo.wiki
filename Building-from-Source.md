@@ -30,9 +30,10 @@ breaking API changes; the triggers, migration steps, and required checks for eac
 held-back line are recorded in the repository's `DEPENDENCY-MIGRATION.md`.
 `net8.0` and .NET 9 both reach end of support on 10 November 2026.
 
-The desktop keeps `AvaloniaUseCompiledBindingsByDefault=false` for now, so
-`{Binding}` stays a reflection binding. Converting each view to compiled bindings
-with an explicit `x:DataType` is a recorded follow-up.
+The desktop uses Avalonia's compiled bindings: every template and item-binding
+scope carries an explicit `x:DataType`, so binding paths are checked at compile
+time. The only reflection bindings left are the scopes bound to the nested
+`ContentRow` row model.
 
 ## Tests
 
