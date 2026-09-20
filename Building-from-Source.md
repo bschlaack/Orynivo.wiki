@@ -23,14 +23,16 @@ native AirPlay 2 support.
 
 ## Dependency pins
 
-A few dependency lines are held back deliberately: Avalonia 12 has breaking API
-changes, `Avalonia.Controls.DataGrid` is in upstream maintenance mode with no
-release beyond 11.3.13, and SkiaSharp
-stays on the 2.88 line that `Avalonia.Skia` 11.3 depends on. The triggers,
-migration steps, and required checks are recorded in the repository's
-`DEPENDENCY-MIGRATION.md`, and Dependabot ignores exactly those major upgrades.
-The solution itself already targets **.NET 10 LTS**; `net8.0` and .NET 9 both
-reach end of support on 10 November 2026.
+The solution targets **.NET 10 LTS** and the desktop uses **Avalonia 12.1.2** with
+**SkiaSharp 3.119.4**, the line `Avalonia.Skia` 12.1.2 depends on. Dependabot
+still ignores Avalonia **major** upgrades, because a future 13 line will have
+breaking API changes; the triggers, migration steps, and required checks for each
+held-back line are recorded in the repository's `DEPENDENCY-MIGRATION.md`.
+`net8.0` and .NET 9 both reach end of support on 10 November 2026.
+
+The desktop keeps `AvaloniaUseCompiledBindingsByDefault=false` for now, so
+`{Binding}` stays a reflection binding. Converting each view to compiled bindings
+with an explicit `x:DataType` is a recorded follow-up.
 
 ## Tests
 
