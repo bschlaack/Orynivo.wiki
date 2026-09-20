@@ -20,7 +20,9 @@ through them, and R resets the picture. With **Reduce motion** enabled it draws 
 spectrum instead of animating.
 
 Presets are INI-style text with `per_frame_init`, `per_frame`, and `per_pixel` expression
-blocks plus `decay`, `zoom`, `warp`, `blur_level`, `wave_alpha`, and `wave_scale`. Supported
+blocks plus `decay`, `zoom`, `warp`, `blur_level`, `wave_alpha`, and `wave_scale`. A
+`per_point` block moves every waveform point, and `shape_N_*` keys add regular polygons with
+their own `per_frame` and `per_point` programs. Supported
 expressions are arithmetic, comparisons, logical operators, the ternary operator, `if(...)`,
 the usual math functions, `pi`, `rand(n)`, and `//` comments. Unknown keys are ignored, so
 Milkdrop presets degrade instead of failing. Put your own `.oryvis` or `.milk` files into the
