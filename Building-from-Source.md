@@ -32,8 +32,7 @@ held-back line are recorded in the repository's `DEPENDENCY-MIGRATION.md`.
 
 The desktop uses Avalonia's compiled bindings: every template and item-binding
 scope carries an explicit `x:DataType`, so binding paths are checked at compile
-time. The only reflection bindings left are the scopes bound to the nested
-`ContentRow` row model.
+time and no reflection binding is left in the views.
 
 ## Tests
 
