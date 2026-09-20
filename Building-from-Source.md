@@ -21,6 +21,22 @@ bridge when an ASIO SDK directory is supplied. Use
 `-SkipAirPlay2Bridge` only when intentionally building without experimental
 native AirPlay 2 support.
 
+## Tests
+
+The managed unit tests run on any platform:
+
+```bash
+dotnet test Orynivo.Core.Tests/Orynivo.Core.Tests.csproj
+dotnet test Orynivo.Tests/Orynivo.Tests.csproj
+dotnet test Orynivo.Server.Tests/Orynivo.Server.Tests.csproj
+```
+
+`Orynivo.Core.Tests` covers the cross-platform core library, `Orynivo.Tests`
+covers pure desktop helpers that do not need a running Avalonia UI, and
+`Orynivo.Server.Tests` covers server middleware without starting the web host.
+Every database test creates its own temporary library, so the suite is safe to
+run in parallel and never touches your real library data.
+
 ## Linux desktop publish
 
 ```bash
