@@ -21,6 +21,12 @@ Locally stored smart playlists resolve against the combined local and Orynivo
 Server library. Remote favourites are supplied by the client when resolving
 server-side smart playlists.
 
+A smart playlist can also keep the tracks most similar to a reference track.
+The editor shows that reference and its minimum similarity score; **Choose
+reference track** replaces it by searching the local library and every
+configured Orynivo Server, and **Remove reference** drops it. Server-stored
+similarity playlists resolve from that server's own cached feature vectors.
+
 ## Up Next
 
 The editable Up Next view is backed by the active playback queue. Entries can
