@@ -34,6 +34,20 @@ The [[Genre Cloud and Infinite Mix|Genre-Cloud-and-Infinite-Mix]] page explains
 hierarchical genre discovery, track and album recommendations, and the
 source-aware automatically replenished queue.
 
+## Editing library metadata
+
+Orynivo never rewrites your media files. Corrections are stored in the library
+database and reapplied after every scan:
+
+- **Bulk editing** in the Tracks table sets the favorite state, the personal
+  rating, or the genre for every selected track at once. The genre is a
+  library-only override; clearing the field removes it and the next scan restores
+  the embedded value. Server-owned tracks are skipped because their genre belongs
+  to that server.
+- **Review metadata** stores confirmed MusicBrainz folder corrections the same
+  way, and **Library Doctor** only ever reports findings until you confirm a
+  removal.
+
 ## Backups
 
 Settings > Library can export the managed library data as a ZIP archive and
