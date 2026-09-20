@@ -56,8 +56,10 @@ position.
 
 **Karaoke** in that view opens a fullscreen window: the active line is centered
 and emphasized while neighbouring lines fade out, over the current cover as a
-dimmed backdrop. Leave it with Esc or a click. Karaoke needs synchronized lyrics;
-a track with only plain lyrics explains that instead of opening the window.
+dimmed backdrop. Enhanced LRC lyrics with word timestamps highlight the active
+word and keep already-sung words in the accent colour. Leave it with Esc or a
+click. Karaoke needs synchronized lyrics; a track with only plain lyrics explains
+that instead of opening the window.
 
 ## Other controls
 
