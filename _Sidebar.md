@@ -3,6 +3,7 @@
 - [[Home]]
 - [[Installation]]
 - [[First-Setup]]
+- [[Dashboard]]
 - [[Local-Library]]
   - [[Library-Doctor]]
 - [[Orynivo-Server]]

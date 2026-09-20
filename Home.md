@@ -11,6 +11,7 @@ each locale.
 
 ## Start here
 
+- [[Dashboard]]
 - [[Installation]]
 - [[First-Setup]]
 - [[Local-Library]]
