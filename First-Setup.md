@@ -32,3 +32,7 @@ See [[Audio-Output]] for platform-specific choices.
 - Enable Internet Radio and Podcasts from Appearance if hidden.
 - Configure [[AI-Chat-and-MCP]] under Integration.
 - Enable signed update checks under Appearance.
+- Turn on **Reduce motion** under Appearance if you prefer no transitions; the
+  Genre Cloud, the Dashboard cover stage, and the karaoke view then switch
+  without animation. The artwork grids can also be opened with Enter or Space,
+  and every transport control carries an accessible name.
