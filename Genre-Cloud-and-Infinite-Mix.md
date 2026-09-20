@@ -54,6 +54,8 @@ available libraries, candidates, and the first queue entries.
 
 Before starting, the compact profile editor lets you choose:
 
+- a **Focus**, **Workout**, or **Wind down** preset that pre-fills the fields
+  below as a starting point;
 - a calm, balanced, or energetic mood;
 - a familiar-to-adventurous discovery level;
 - a listening-history period of 3, 7, 30, or 90 days;
