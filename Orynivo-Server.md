@@ -14,6 +14,12 @@ Edit the `Orynivo` section in `appsettings.json`:
     "ApiKey": "replace-with-a-random-key",
     "LibraryPaths": ["/music"],
     "ScanOnStartup": true,
+  "BackupSchedule": {
+    "Enabled": false,
+    "IntervalDays": 7,
+    "RetentionCount": 3,
+    "Directory": ""
+  },
     "ServerName": "Music Server"
   }
 }

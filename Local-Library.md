@@ -61,6 +61,13 @@ an interval in days, how many backups to keep, and a backup folder (default: a
 to run one immediately. Orynivo writes the archive, removes older ones beyond the
 retention count, and shows the last successful run.
 
+**Cloud backup target** uploads each completed archive to a WebDAV collection as
+well. Enter the WebDAV URL, an optional sub-folder, and optional Basic
+credentials. The password is stored in the encrypted per-user credential store
+and never written to `settings.json`; only plain `http`/`https` URLs without
+embedded credentials are accepted. A failed upload leaves the local archive in
+place and reports the failure in the status line.
+
 ## Data location
 
 The local SQLite database, artwork, waveform data, search index, and caches are
