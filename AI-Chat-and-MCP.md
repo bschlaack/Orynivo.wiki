@@ -75,7 +75,7 @@ HTTP-based MCP transport, not a command-based stdio server.
 The server identifies itself as `Orynivo` version `1.0`. Individual tools can
 be disabled in Settings. A disabled tool returns `Tool is disabled.`.
 
-See [[MCP-Tool-Reference]] for all 32 tools, their arguments, and examples.
+See [[MCP-Tool-Reference]] for all 34 tools, their arguments, and examples.
 
 ## Embedded AI chat endpoint
 

@@ -1,6 +1,6 @@
 # MCP Tool Reference
 
-Orynivo exposes 32 tools. External clients call them through the shared MCP
+Orynivo exposes 34 tools. External clients call them through the shared MCP
 endpoint documented in [[AI-Chat-and-MCP]]. The embedded AI chat uses the same
 tools directly inside the application.
 
@@ -61,6 +61,7 @@ Example:
 | Tool | Arguments | Result or effect |
 | --- | --- | --- |
 | `search_library` | All arguments are optional; see below | Searches or browses the local library and every configured Orynivo Server. |
+| `get_track_key` | **`path`**: local file path or opaque `orynivo://` track reference | Returns the estimated musical key as a Camelot wheel label such as `8A`, or reports that no key was estimated. |
 
 Structured search arguments:
 
@@ -203,6 +204,7 @@ Smart-playlist criteria:
 | Tool | Arguments | Result or effect |
 | --- | --- | --- |
 | `get_play_history` | `date`: `YYYY-MM-DD`; `limit`: integer `1`–`100`, default `20` | Returns entries for a local calendar date, or the latest entries if no date is supplied. |
+| `get_year_in_review` | `year`: four-digit year, default the current year; `topCount`: integer `1`–`10`, default `5` | Returns listened hours, active days, the monthly breakdown, and the leading genres, albums, and artists for that calendar year. |
 
 ## Web
 
