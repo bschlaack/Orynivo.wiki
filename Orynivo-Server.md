@@ -83,6 +83,15 @@ curl -G 'http://server:5280/api/search/structured' \
   --data-urlencode 'limit=20'
 ```
 
+## Cross-device resume
+
+Each profile has its own last playback position per track. The client publishes it
+at most every 20 seconds through the authenticated `PUT /api/tracks/{id}/position`
+and reads it with `GET /api/tracks/{id}/position`; only a position and timestamp
+are stored, never a stream URL or API key. Starting such a track on another device
+offers a **Resume** action in the transport when the stored position is
+meaningfully ahead.
+
 ## Updates
 
 Remote server updates are opt-in and use signed, hash-verified DEB/RPM bundles.
