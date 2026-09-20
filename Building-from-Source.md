@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- .NET 8 SDK
+- .NET 10 SDK
 - Git
 - FFmpeg/FFprobe for runtime media features
 - Windows: Visual Studio C++ tools for the native cwASIO bridge
@@ -23,11 +23,14 @@ native AirPlay 2 support.
 
 ## Dependency pins
 
-A few dependency lines are held back deliberately: Avalonia 12 needs the .NET 9
-SDK, `Avalonia.Controls.DataGrid` has no release beyond 11.3.13, and SkiaSharp
+A few dependency lines are held back deliberately: Avalonia 12 has breaking API
+changes, `Avalonia.Controls.DataGrid` is in upstream maintenance mode with no
+release beyond 11.3.13, and SkiaSharp
 stays on the 2.88 line that `Avalonia.Skia` 11.3 depends on. The triggers,
 migration steps, and required checks are recorded in the repository's
 `DEPENDENCY-MIGRATION.md`, and Dependabot ignores exactly those major upgrades.
+The solution itself already targets **.NET 10 LTS**; `net8.0` and .NET 9 both
+reach end of support on 10 November 2026.
 
 ## Tests
 
