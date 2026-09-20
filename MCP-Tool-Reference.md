@@ -1,6 +1,6 @@
 # MCP Tool Reference
 
-Orynivo exposes 34 tools. External clients call them through the shared MCP
+Orynivo exposes 37 tools. External clients call them through the shared MCP
 endpoint documented in [[AI-Chat-and-MCP]]. The embedded AI chat uses the same
 tools directly inside the application.
 
@@ -205,6 +205,9 @@ Smart-playlist criteria:
 | --- | --- | --- |
 | `get_play_history` | `date`: `YYYY-MM-DD`; `limit`: integer `1`–`100`, default `20` | Returns entries for a local calendar date, or the latest entries if no date is supplied. |
 | `get_year_in_review` | `year`: four-digit year, default the current year; `topCount`: integer `1`–`10`, default `5` | Returns listened hours, active days, the monthly breakdown, and the leading genres, albums, and artists for that calendar year. |
+| `set_tracks_favorite` | **`paths`**: array of local absolute file paths and/or opaque `orynivo://` references; **`favorite`**: boolean | Marks or unmarks the listed tracks as favorites. |
+| `set_tracks_rating` | **`paths`**: array of local absolute file paths and/or opaque `orynivo://` references; **`rating`**: integer `0`-`5` | Sets the personal rating of the listed tracks. |
+| `create_similar_playlist` | **`name`**: string; **`path`**: local path or opaque `orynivo://` reference; `minimumScore`: number `0`-`1` | Creates a smart playlist of the tracks most similar to the reference track. |
 
 ## Web
 
