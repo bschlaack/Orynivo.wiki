@@ -21,6 +21,14 @@ bridge when an ASIO SDK directory is supplied. Use
 `-SkipAirPlay2Bridge` only when intentionally building without experimental
 native AirPlay 2 support.
 
+## Dependency pins
+
+A few dependency lines are held back deliberately: Avalonia 12 needs the .NET 9
+SDK, `Avalonia.Controls.DataGrid` has no release beyond 11.3.13, and SkiaSharp
+stays on the 2.88 line that `Avalonia.Skia` 11.3 depends on. The triggers,
+migration steps, and required checks are recorded in the repository's
+`DEPENDENCY-MIGRATION.md`, and Dependabot ignores exactly those major upgrades.
+
 ## Tests
 
 The managed unit tests run on any platform:
