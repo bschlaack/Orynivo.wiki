@@ -14,6 +14,14 @@ Use a strong random API key and expose the server only to trusted networks.
 Audio stream URLs may carry the API key for direct FFmpeg use; treat them as
 sensitive.
 
+## Scrobbling
+
+Optional Last.fm scrobbling sends played tracks, "now playing" notifications, and
+love/unlove changes to Last.fm. The API secret and the session key live only in
+the encrypted per-user credential store, and scrobbles are queued locally and
+flushed in the background, so playback and artist-information lookups are never
+blocked. Love/unlove changes are best effort and are not queued while offline.
+
 ## Web browsing
 
 Arbitrary page fetching uses SSRF protection and refuses private, loopback,
