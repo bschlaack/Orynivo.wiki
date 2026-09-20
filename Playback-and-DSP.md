@@ -12,6 +12,22 @@ ReplayGain can be disabled or set to track or album mode with fallback to the
 other available value. Embedded tags are imported during scanning. Analysis of
 missing values is optional because it can be expensive on large libraries.
 
+## Visualizer
+
+**Visualisierung** in the sidebar opens a fullscreen music visualizer that reacts to the
+playing audio. Escape closes it, a click or Space switches the preset, the arrow keys step
+through them, and R resets the picture. With **Reduce motion** enabled it draws a static
+spectrum instead of animating.
+
+Presets are INI-style text with `per_frame_init`, `per_frame`, and `per_pixel` expression
+blocks plus `decay`, `zoom`, `warp`, `blur_level`, `wave_alpha`, and `wave_scale`. Supported
+expressions are arithmetic, comparisons, logical operators, the ternary operator, `if(...)`,
+the usual math functions, `pi`, `rand(n)`, and `//` comments. Unknown keys are ignored, so
+Milkdrop presets degrade instead of failing. Put your own `.oryvis` or `.milk` files into the
+folder configured under **Preset folder** (default: a `visualizer-presets` folder below the
+per-user data directory); files that cannot be parsed are skipped and counted in the on-screen
+label.
+
 ## Output sample rate
 
 **Maximum output sample rate** under Playback caps the PCM output rate for exclusive
