@@ -12,6 +12,19 @@ ReplayGain can be disabled or set to track or album mode with fallback to the
 other available value. Embedded tags are imported during scanning. Analysis of
 missing values is optional because it can be expensive on large libraries.
 
+## Output sample rate
+
+**Maximum output sample rate** under Playback caps the PCM output rate for exclusive
+WASAPI and ASIO/cwASIO. **Automatic** (the default) uses the highest rate the device
+offers, which is right for most setups; a cap helps when a driver advertises a rate it
+cannot reproduce cleanly, such as a Sound BlasterX AE-5 in Direct Mode reporting
+384 kHz. A cap only reorders the candidates, so playback still falls back to a higher
+rate when the device supports nothing at or below it.
+
+DSD sources are unaffected by this setting in one respect: they are always converted at
+an exact division of their own rate (176.4 kHz or 88.2 kHz for DSD64, and so on), never
+at a fractional ratio.
+
 ## Audio analysis
 
 Optional acoustic analysis derives compact descriptors for every track: energy,
