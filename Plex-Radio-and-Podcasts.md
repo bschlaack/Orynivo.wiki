@@ -24,3 +24,8 @@ state, and resume positions are stored locally.
 
 Podcast search supports category and language filters. Episode lists are sorted
 newest first.
+
+Episodes can be downloaded for offline playback from their row context menu.
+Downloaded episodes play from the local cache and are marked in the status
+column. Settings > Library sets the cache size limit; when it is exceeded the
+least recently used downloads are removed first.
