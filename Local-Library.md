@@ -42,8 +42,8 @@ database and reapplied after every scan:
 - **Bulk editing** in the Tracks table sets the favorite state, the personal
   rating, or the genre for every selected track at once. The genre is a
   library-only override; clearing the field removes it and the next scan restores
-  the embedded value. Server-owned tracks are skipped because their genre belongs
-  to that server.
+  the embedded value. Server-owned tracks store their override on the owning
+  server through its authenticated genre endpoint.
 - **Review metadata** stores confirmed MusicBrainz folder corrections the same
   way, and **Library Doctor** only ever reports findings until you confirm a
   removal.
