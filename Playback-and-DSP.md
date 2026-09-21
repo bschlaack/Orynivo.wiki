@@ -24,7 +24,11 @@ blocks plus `decay`, `zoom`, `warp`, `blur_level`, `wave_alpha`, and `wave_scale
 `per_point` block moves every waveform point, and `shape_N_*` keys add regular polygons with
 their own `per_frame` and `per_point` programs. Supported
 expressions are arithmetic, comparisons, logical operators, the ternary operator, `if(...)`,
-the usual math functions, `pi`, `rand(n)`, and `//` comments. Unknown keys are ignored, so
+the usual math functions, `pi`, `rand(n)`, the compound assignments `+=`, `-=`, `*=`, `/=`,
+and `%=`, `loop(count, statements)`, the shared `megabuf`/`gmegabuf` tables, and `//`
+comments. Milkdrop's `warp_N`/`comp_N` HLSL shader blocks run when they parse; the per-pixel
+comp pass draws on a reduced-resolution grid and is left out for the rest of the frame when it
+would exceed the frame budget. Unknown keys are ignored, so
 Milkdrop presets degrade instead of failing. Put your own `.oryvis` or `.milk` files into the
 folder configured under **Preset folder** (default: a `visualizer-presets` folder below the
 per-user data directory); files that cannot be parsed are skipped and counted in the on-screen
