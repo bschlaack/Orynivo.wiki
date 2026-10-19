@@ -1,4 +1,4 @@
-**Orynivo Wiki**
+# Orynivo Wiki
 
 - [[Home]]
 - [[Installation]]
@@ -7,6 +7,7 @@
 - [[Local-Library]]
   - [[Library-Doctor]]
 - [[Orynivo-Server]]
+  - [[Server-Behind-a-Reverse-Proxy]]
 - [[Audio-Output]]
 - [[Playback-and-DSP]]
 - [[Genre-Cloud-and-Infinite-Mix]]
